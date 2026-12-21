@@ -16,7 +16,6 @@
 
 
 
-
 <br>
 
 
@@ -28,11 +27,6 @@
 
 
 
-
-
-<br>
-
-<br>
 
 <br>
 
@@ -60,18 +54,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 </div>
 
 
-
-
-
-
-
-
-
-
-
-
-
-<br>
 
 
 
@@ -183,8 +165,6 @@ alt="Mihaela Koseva (Михаела Косева) • Sofia University (Софи
 
 
 
-
-<br>
 <br>
 
 
